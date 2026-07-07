@@ -51,7 +51,7 @@ loadstring(game:HttpGet(("https://raw.githubusercontent.com/daucobonhi/Ui-Redz-V
     AddButton(Tab2o, {
      Name = "nyann os fram v1",
     Callback = function()
-	  loadstring(game:HttpGet("https://raw.githubusercontent.com/86224472741926/Script/refs/heads/main/message.txt"))()
+	  loadstring(game:HttpGet("https://raw.githubusercontent.com/86224472741926/nyann-os-fram/refs/heads/main/message.txt"))()
   end
   })
   AddButton(Tab2o, {
